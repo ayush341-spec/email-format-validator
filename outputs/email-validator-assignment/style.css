@@ -1,0 +1,76 @@
+body {
+    min-height: 100vh;
+    background-color: #eef4fb;
+    font-family: Arial, sans-serif;
+}
+
+.validator-box {
+    padding: 30px;
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.validator-box h1 {
+    margin-bottom: 10px;
+    color: #1769e8;
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-label {
+    color: #344054;
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #bfc9d8;
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: #1769e8;
+    box-shadow: 0 0 0 2px rgba(23, 105, 232, 0.15);
+}
+
+.form-text {
+    color: #667085;
+    line-height: 1.6;
+}
+
+.btn-primary {
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1769e8;
+}
+
+.btn-primary:hover {
+    background-color: #0f55bd;
+}
+
+#result .alert {
+    margin-bottom: 0;
+    border-radius: 8px;
+}
+
+#result ul {
+    padding-left: 20px;
+}
+
+#result code {
+    color: #b42345;
+}
+
+@media (max-width: 576px) {
+    .validator-box {
+        padding: 22px 18px;
+    }
+
+    .validator-box h1 {
+        font-size: 27px;
+    }
+}

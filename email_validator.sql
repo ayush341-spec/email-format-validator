@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS email_validator
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_general_ci;
+
+USE email_validator;
+
+CREATE TABLE IF NOT EXISTS emails (
+    id INT NOT NULL AUTO_INCREMENT,
+    email VARCHAR(255) NOT NULL,
+    status VARCHAR(20) NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
